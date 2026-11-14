@@ -1,0 +1,8 @@
+# Claude Code working files
+CLAUDE.md
+.claude/
+tasks/
+
+# Secrets
+.env
+.env.*
