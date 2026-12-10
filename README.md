@@ -39,6 +39,7 @@ Please feel free to reach out to me on [X](https://x.com/mamo_sasuke) or [Linked
 
 #### Grants, Fellowships & Scholarships
 
+- Fujiwara Scholarship, Keio University, 2026.09 - 2027.03
 - [TRENG Support, Research Grant, 2026](https://www.toray-eng.co.jp/news/2026/20261015.html) (10 of 90 applications selected)
 - [NEDO Entrepreneurs Program (NEP), Pioneering Course](https://nep.nedo.go.jp/selected/8ae62037-8e9c-42a8-a7e3-e434d5d7f8b9), 2026.04 - 2027.03
 - [Kuma Foundation, 10th Scholar](https://kuma-foundation.org/student/mamoru-ota/), 2026.04 - 2027.03
