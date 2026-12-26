@@ -33,6 +33,7 @@ Please feel free to reach out to me on [X](https://x.com/mamo_sasuke) or [Linked
 
 #### Awards
 
+- [OPEN UP ACTION for GOOD AWARDS: Special Award, 2026](https://openupgroup.co.jp/2026/12/3436/)
 - [AMD Open Robotics Hackathon: 3rd🥉, 2025](https://www.amd.com/en/developer/resources/technical-articles/2025/amd-open-robotics-hackathon-recap.html)
 - [RAMI (Robotics for Asset Maintenance and Inspection): 2nd🥈, Best Rookie Team Award, 2025](https://rami2025.tilda.ws/)
 - [Fujiwara Prize, 2024](https://www.keio.ac.jp/ja/st/news/20240327-1/)
