@@ -9,7 +9,7 @@ Please feel free to reach out to me on [X](https://x.com/mamo_sasuke) or [Linked
 
 - Ph.D. in Electrical and Electronic Engineering, Keio University, 2026.09 - Present
 - Chief Technology Officer (CTO), Elric Inc., 2026.06 - Present
-- Team Leader, [NEDO GENIAC-PRIZE](https://geniac-prize.nedo.go.jp/theme2/leader/) (contest on foundation models for Physical AI), 2026.11 - Present
+- Team Leader, [NEDO GENIAC-PRIZE](https://geniac-prize.nedo.go.jp/theme2/leader/) (contest on foundation models for Physical AI), 2026.11 - 2026.12
 - JEMARO (Japan-Europe Master on Advanced Robotics), 2024.09 - 2026.09
 - M.E. in Electrical and Electronic Engineering, Keio University, 2025.07 - 2026.09
 - M.E. in Robotics Engineering, Università degli Studi di Genova, 2024.09 - 2025.07
