@@ -25,7 +25,7 @@ Please feel free to reach out to me on [X](https://x.com/mamo_sasuke) or [Linked
 #### Publications
 
 - Contrastive Multimodal World Model for Zero-Shot Granular Material Manipulation, Submitted 2026
-- Multimodal World Model with Multiple Timescales, ICDL2026
+- [Multimodal World Model with Multiple Timescales, ICDL2026](https://ieeexplore.ieee.org/abstract/document/11816882)
 - 対照学習を用いたマルチモーダル世界モデルに基づく粒状物体の注ぎ操作, RSJ2026
 - 実ロボットの物体操作データで学習した異なる世界モデルの長期予測性能比較, RSJ2026
 - [時間的階層性を持つマルチモーダル世界モデル, JSAI2026](https://www.jstage.jst.go.jp/article/pjsai/JSAI2026/0/JSAI2026_1E3OS39a02/_article/-char/ja)
