@@ -22,7 +22,7 @@ Please feel free to reach out to me on [X](https://x.com/mamo_sasuke) or [Linked
 - [M4RSSM](https://github.com/Mamo1031/M4RSSM) - Multi-timescale multimodal RSSM world model (vision, tactile, audio, action)
 - [llm-router](https://github.com/Mamo1031/llm-router) - Benchmark comparing LLM routing strategies by accuracy and cost
 
-#### Publications
+#### Publications ([Google Scholar](https://scholar.google.com/citations?user=QFtiFkwAAAAJ))
 
 - Contrastive Multimodal World Model for Zero-Shot Granular Material Manipulation, Submitted 2026
 - [Multimodal World Model with Multiple Timescales, ICDL2026](https://ieeexplore.ieee.org/abstract/document/11816882)
